@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Scraperr — Benin Tourism Intelligence Dashboard. Real-time aggregated news, events, and insights about tourism in the Republic of Benin.">
+    <title>Scraperr — Benin Tourism Intelligence</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Petrona:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- TOP NAVIGATION BAR                                      -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <nav id="topnav" class="topnav">
+        <div class="topnav__left">
+            <div class="topnav__logo" id="logo">
+                <img src="Design-guidelines/logowtbblack.jpeg" alt="Welcome to Benin" class="topnav__logo-img">
+            </div>
+            <div class="topnav__tabs">
+                <button class="topnav__tab topnav__tab--active" data-tab="dashboard" id="tab-dashboard">Dashboard</button>
+                <button class="topnav__tab" data-tab="sources" id="tab-sources">Sources</button>
+                <button class="topnav__tab" data-tab="saved" id="tab-saved">Saved</button>
+            </div>
+        </div>
+        <div class="topnav__right">
+            <div class="topnav__search" id="search-container">
+                <svg class="topnav__search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                </svg>
+                <input type="text" id="search-input" class="topnav__search-input" placeholder="Search articles...">
+            </div>
+            <button class="topnav__refresh" id="btn-refresh" title="Refresh data">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                    <path d="M3 3v5h5"/>
+                    <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+                    <path d="M16 16h5v5"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- MOBILE HAMBURGER                                        -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle sidebar">
+        <span></span><span></span><span></span>
+    </button>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- MAIN LAYOUT                                             -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div class="layout" id="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar__section">
+                <h3 class="sidebar__title">Sources</h3>
+                <div class="sidebar__filters" id="source-filters">
+                    <button class="filter-btn filter-btn--active" data-source="all">
+                        <span class="filter-dot" style="background: var(--gold-primary)"></span>
+                        All Sources
+                        <span class="filter-count" id="count-all">0</span>
+                    </button>
+                    <button class="filter-btn" data-source="google_news_fr">
+                        <span class="filter-dot" style="background: var(--src-google)"></span>
+                        Google News (FR)
+                        <span class="filter-count" id="count-google_news_fr">0</span>
+                    </button>
+                    <button class="filter-btn" data-source="google_news_en">
+                        <span class="filter-dot" style="background: var(--src-google)"></span>
+                        Google News (EN)
+                        <span class="filter-count" id="count-google_news_en">0</span>
+                    </button>
+                    <button class="filter-btn" data-source="benin_tourisme">
+                        <span class="filter-dot" style="background: var(--src-benin)"></span>
+                        Bénin Tourisme
+                        <span class="filter-count" id="count-benin_tourisme">0</span>
+                    </button>
+                    <button class="filter-btn" data-source="reddit">
+                        <span class="filter-dot" style="background: var(--src-reddit)"></span>
+                        Reddit
+                        <span class="filter-count" id="count-reddit">0</span>
+                    </button>
+                    <button class="filter-btn" data-source="youtube">
+                        <span class="filter-dot" style="background: var(--src-youtube)"></span>
+                        YouTube
+                        <span class="filter-count" id="count-youtube">0</span>
+                    </button>
+                    <button class="filter-btn" data-source="newsdata">
+                        <span class="filter-dot" style="background: var(--src-newsdata)"></span>
+                        NewsData
+                        <span class="filter-count" id="count-newsdata">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar__section">
+                <h3 class="sidebar__title">Categories</h3>
+                <div class="sidebar__filters" id="category-filters">
+                    <button class="filter-btn filter-btn--active" data-category="all">
+                        <span class="filter-dot" style="background: var(--gold-primary)"></span>
+                        All Categories
+                    </button>
+                    <button class="filter-btn" data-category="policy">🏛️ Policy</button>
+                    <button class="filter-btn" data-category="hotel">🏨 Hotels</button>
+                    <button class="filter-btn" data-category="restaurant">🍽️ Restaurants</button>
+                    <button class="filter-btn" data-category="lounge">🛋️ Lounges</button>
+                    <button class="filter-btn" data-category="bar">🍸 Bars</button>
+                    <button class="filter-btn" data-category="tour_guide">🧭 Tour Guides</button>
+                    <button class="filter-btn" data-category="agency">✈️ Agencies</button>
+                    <button class="filter-btn" data-category="festival">🎭 Festivals</button>
+                    <button class="filter-btn" data-category="transport">🚗 Transport</button>
+                    <button class="filter-btn" data-category="culture">🏺 Culture</button>
+                    <button class="filter-btn" data-category="general">📰 General</button>
+                </div>
+            </div>
+
+            <div class="sidebar__section sidebar__meta">
+                <p class="sidebar__meta-text">
+                    Last updated: <span id="last-updated">—</span>
+                </p>
+                <p class="sidebar__meta-text">
+                    Powered by <strong>Scraperr</strong>
+                </p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main" id="main-content">
+
+            <!-- HERO STATS ROW -->
+            <section class="stats-row" id="stats-row">
+                <div class="stat-card stat-card--hero" id="stat-total">
+                    <div class="stat-card__label">Total Articles</div>
+                    <div class="stat-card__value" id="stat-total-value">0</div>
+                    <div class="stat-card__sub" id="stat-total-sub">from 0 sources</div>
+                </div>
+                <div class="stat-card stat-card--accent" id="stat-new">
+                    <div class="stat-card__label">New Today</div>
+                    <div class="stat-card__value" id="stat-new-value">0</div>
+                    <div class="stat-card__badge stat-card__badge--new">↑ fresh</div>
+                </div>
+                <div class="stat-card" id="stat-saved">
+                    <div class="stat-card__label">Saved Items</div>
+                    <div class="stat-card__value" id="stat-saved-value">0</div>
+                    <div class="stat-card__sub">bookmarked</div>
+                </div>
+                <div class="stat-card" id="stat-sources">
+                    <div class="stat-card__label">Active Sources</div>
+                    <div class="stat-card__value" id="stat-sources-value">0</div>
+                    <div class="stat-card__sub">connected</div>
+                </div>
+            </section>
+
+            <!-- SOURCE TICKER -->
+            <section class="ticker" id="ticker">
+                <!-- Populated by JS -->
+            </section>
+
+            <!-- FEED HEADER -->
+            <div class="feed-header" id="feed-header">
+                <h2 class="feed-header__title" id="feed-title">Latest Feed</h2>
+                <div class="feed-header__actions">
+                    <select class="feed-sort" id="feed-sort">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- NEWS CARD GRID -->
+            <div class="card-grid" id="card-grid">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state" id="empty-state" style="display: none;">
+                <div class="empty-state__icon">🔍</div>
+                <h3 class="empty-state__title">No articles found</h3>
+                <p class="empty-state__text">Try adjusting your filters or run the scrapers to fetch fresh content.</p>
+            </div>
+
+            <!-- LOAD MORE -->
+            <div class="load-more-container" id="load-more-container" style="display: none;">
+                <button class="load-more-btn" id="btn-load-more">Load More</button>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- TOAST NOTIFICATION                                      -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div class="toast" id="toast">
+        <span id="toast-message"></span>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- LOADING OVERLAY                                         -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div class="loading-overlay" id="loading-overlay" style="display: none;">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Fetching Benin tourism intel...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

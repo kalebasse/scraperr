@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Temporary files
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if applicable)
+node_modules/

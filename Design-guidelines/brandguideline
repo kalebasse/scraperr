@@ -1,0 +1,24 @@
+Colors
+Primary:
+#C99A44
+Secondary:
+#212B32
+Accent:
+#C99A44
+Background:
+#1A2228
+Text Primary:
+#1A2228
+Link:
+#EFE6D3
+Fonts
+Sora(heading)
+Arial(body)
+Petrona(unknown)
+Georgia(unknown)
+Typography
+primary: Arial
+heading: Sora
+h1: 16px
+h2: 41.6px
+body: 16px
