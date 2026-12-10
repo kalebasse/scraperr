@@ -1,357 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T07:10:04Z",
-    "total_items": 30,
+    "generated_at": "2026-12-10T20:39:52Z",
+    "total_items": 27,
     "sources_scraped": [
-      "google_news_en",
       "benin_tourisme"
     ],
-    "new_items_count": 27,
+    "new_items_count": 0,
     "dedup_removed_count": 0
   },
   "items": [
-    {
-      "id": "81e627a9e1af2efb",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Sofitel CotonouMarina Hôtel · Séjourner →",
-      "description": "",
-      "url": "https://sofitel.accor.com/fr/hotels/B845.html",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "hotel"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "323bbd51b4935853",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Bio GuéraStatue équestre · Découvrir →",
-      "description": "",
-      "url": "https://benintourisme.bj/destinations/le-monument-bio-guera/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "general"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "b83f309564d13717",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Cotonou→Entre art, culture, gastronomie et effervescence urbaine, Cotonou est le cœur battant du Bénin et la porte d'entrée de la destination.",
-      "description": "",
-      "url": "https://benintourisme.bj/villes/cotonou/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "restaurant",
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "4fac5853015c381c",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Ouidah→Berceau du Vodun et haut lieu de mémoire de la traite transatlantique, Ouidah est une ville où histoire, spiritualité et culture se rencontrent depuis des siècles.",
-      "description": "",
-      "url": "https://benintourisme.bj/villes/ouidah/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "festival",
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "f507f40f5da03eb4",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Porto-Novo→Capitale du Bénin, Porto-Novo séduit par son patrimoine architectural, ses influences afro-brésiliennes et ses traditions qui façonnent son identité depuis des siècles.",
-      "description": "",
-      "url": "https://benintourisme.bj/villes/porto-novo/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "festival",
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "d85920d40727d3a6",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Sô-Ava (Ganvié)→Entre villages sur pilotis, canaux paisibles et traditions séculaires, Ganvié, au cœur de Sô-Ava, invite à découvrir un art de vivre unique, entièrement façonné par l'eau.",
-      "description": "",
-      "url": "https://benintourisme.bj/villes/so-ava/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "festival",
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "03ce130e1053a74b",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Abomey→Ancienne capitale du royaume du Danxomè, Abomey dévoile plusieurs siècles d'histoire royale à travers un patrimoine parmi les plus remarquables d'Afrique de l'Ouest.",
-      "description": "",
-      "url": "https://benintourisme.bj/villes/abomey/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "052d7be6c957c92c",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Natitingou→Entre montagnes, villages traditionnels et paysages spectaculaires, Natitingou est le point de départ idéal pour découvrir l'une des régions les plus authentiques du Bénin.",
-      "description": "",
-      "url": "https://benintourisme.bj/villes/natitingou/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "festival",
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "b25207a25b1b2714",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "02-09Janvier 2027Vodun DaysLes Vodun Days, le premier rendez-vous international autour des arts, de la culture et de la spiritualité Vodun.",
-      "description": "",
-      "url": "https://vodundays.bj/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "festival",
-        "culture"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "8b3505fa2d24d541",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "26-27Décembre 2026Weloveya",
-      "description": "",
-      "url": "https://www.weloveyafestival.com/",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "general"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "5eca73078001441c",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "07-08Août 2027Festival des Masques",
-      "description": "",
-      "url": "https://festivaldesmasques.bj",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "festival"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "aecc82313e8c6226",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Monde de Splendeurs",
-      "description": "",
-      "url": "https://benintourisme.bj/?insp_tab=culture#inspiration",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "general"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "648e2181b90623e2",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Inspirations",
-      "description": "",
-      "url": "https://benintourisme.bj/#discover",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "general"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
-    {
-      "id": "852ff782caa9a8a7",
-      "source": "benin_tourisme",
-      "source_label": "Bénin Tourisme",
-      "title": "Agenda",
-      "description": "",
-      "url": "https://benintourisme.bj/#events",
-      "image_url": null,
-      "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:55Z",
-      "scraped_at": "2026-12-09T07:09:55Z",
-      "language": "fr",
-      "categories": [
-        "general"
-      ],
-      "engagement": {
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "views": null
-      },
-      "raw_metadata": {},
-      "is_new": true
-    },
     {
       "id": "450316d567878958",
       "source": "benin_tourisme",
@@ -361,8 +18,8 @@
       "url": "https://benintourisme.bj/splendeurs/histoire-memoire/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_683,c_scale/f_auto,q_auto/v1791057245/benintourisme/histoire-memoire_84130a5d/histoire-memoire_84130a5d.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "culture"
@@ -374,7 +31,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "28d0881efcba3a20",
@@ -385,8 +42,8 @@
       "url": "https://benintourisme.bj/splendeurs/patrimoines-traditions/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_819,h_1024,c_scale/f_auto,q_auto/v1791057577/benintourisme/cultuel-1_82991c36/cultuel-1_82991c36.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "festival",
@@ -399,7 +56,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9227a77defee08a3",
@@ -410,8 +67,8 @@
       "url": "https://benintourisme.bj/splendeurs/art-culture-creativite/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_683,h_1024,c_scale/f_auto,q_auto/v1791057711/benintourisme/mur-graffe-1-1_82114d24/mur-graffe-1-1_82114d24.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "culture"
@@ -423,7 +80,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "680d9462008d9c70",
@@ -434,8 +91,8 @@
       "url": "https://benintourisme.bj/splendeurs/nature-sport-balneaire/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_576,c_scale/f_auto,q_auto/v1791058113/benintourisme/ganvie_8075f06d/ganvie_8075f06d.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "general"
@@ -447,7 +104,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f90bd5c6e610d856",
@@ -458,8 +115,8 @@
       "url": "https://benintourisme.bj/splendeurs/mice/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_683,c_scale/f_auto,q_auto/v1791058427/benintourisme/mice_793adf18/mice_793adf18.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "festival",
@@ -472,7 +129,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "728f772b4a22f400",
@@ -483,8 +140,8 @@
       "url": "https://benintourisme.bj/experiences/face-a-latlantique/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_656,c_scale/f_auto,q_auto/v1791057175/benintourisme/plages-benin-3_845e1a0f/plages-benin-3_845e1a0f.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "general"
@@ -496,7 +153,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "79f58d1681b505ab",
@@ -507,8 +164,8 @@
       "url": "https://benintourisme.bj/experiences/vivre-les-traditions/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_576,c_scale/f_auto,q_auto/v1791065811/benintourisme/arene-de-ouidah-1-1_677336a3/arene-de-ouidah-1-1_677336a3.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "festival"
@@ -520,7 +177,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "32b901d773ace67c",
@@ -531,8 +188,8 @@
       "url": "https://benintourisme.bj/experiences/au-fil-de-leau/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_575,c_scale/f_auto,q_auto/v1791057113/benintourisme/ganvie-1-1_8473e7d1/ganvie-1-1_8473e7d1.jpg?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "general"
@@ -544,19 +201,19 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6325b903e611281c",
       "source": "benin_tourisme",
       "source_label": "Bénin Tourisme",
       "title": "La Route des Couvents Vodun",
-      "description": "Ici, le Vodun ne se raconte pas seulement : il se rencontre dans les lieux où il vit, se transmet et se pratique.",
+      "description": "Ici, le Vodun ne se raconte pas seulement : il se rencontre, dans les lieux où il vit, se transmet et se pratique. De couvent en couvent, la Route vous ouvre les portes de ces maisons du Vodun, en compagnie de ceux qui les font vivre.",
       "url": "https://benintourisme.bj/experiences/la-route-des-couvents-vodun/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_768,c_scale/f_auto,q_auto/v1791046862/benintourisme/couvent-sakpata-cour-arbre-batiments-toit-de-chaume_1213c78b4/couvent-sakpata-cour-arbre-batiments-toit-de-chaume_1213c78b4.webp?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "festival",
@@ -569,7 +226,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "23db89f86511ae1f",
@@ -580,8 +237,8 @@
       "url": "https://benintourisme.bj/experiences/sillonner-en-pirogue-les-rues-deau-de-ganvie/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_683,c_scale/f_auto,q_auto/v1791043924/benintourisme/experience-ganvie-vue-aerienne-maisons-sur-pilotis-lac-nokoue/experience-ganvie-vue-aerienne-maisons-sur-pilotis-lac-nokoue.webp?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "culture"
@@ -593,7 +250,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6d70aef63d3cbf8d",
@@ -604,8 +261,8 @@
       "url": "https://benintourisme.bj/experiences/remonter-en-pirogue-la-riviere-noire-dadjarra/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_575,c_scale/f_auto,q_auto/v1791044970/benintourisme/experience-riviere-noire-adjarra-vue-aerienne-pirogue-piroguier/experience-riviere-noire-adjarra-vue-aerienne-pirogue-piroguier.webp?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "festival",
@@ -618,7 +275,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e987a72269944d45",
@@ -629,8 +286,8 @@
       "url": "https://benintourisme.bj/experiences/faire-son-marche-a-ganhi-puis-passer-en-cuisine/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_684,c_scale/f_auto,q_auto/v1791041556/benintourisme/experience-ganhi-marche-etals-fruits-legumes-paniers-colores/experience-ganhi-marche-etals-fruits-legumes-paniers-colores.webp?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "restaurant"
@@ -642,7 +299,7 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e83755aedb3995ba",
@@ -653,8 +310,8 @@
       "url": "https://benintourisme.bj/experiences/etre-recu-en-audience-par-un-roi-dabomey-a-nikki/",
       "image_url": "https://res.cloudinary.com/benintourisme/images/w_1024,h_682,c_scale/f_auto,q_auto/v1791044701/benintourisme/experience-audience-royale-cour-palais-royal-case-ocre-toit-de-chaume/experience-audience-royale-cour-palais-royal-case-ocre-toit-de-chaume.webp?_i=AA",
       "author": "Bénin Tourisme (Officiel)",
-      "published_at": "2026-12-09T07:09:54Z",
-      "scraped_at": "2026-12-09T07:09:54Z",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
       "language": "fr",
       "categories": [
         "culture"
@@ -666,20 +323,93 @@
         "views": null
       },
       "raw_metadata": {},
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "24843d40be75ca06",
-      "source": "google_news_en",
-      "source_label": "Google News (EN)",
-      "title": "Atiku Leads ADC Campaign to Oba of Benin, Pledges Respect for Traditional Institutions",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUpRaDBYV1BXSWJhb1dNMjEtdmliMkVWLUJ0dTh5bVMxVWdHVU90T19tRDJPNzljRmo4M2ExQlFtTGNHZm52WjI0RkRzbVdmWUZLSkQ4a3RCMFlTTGU5eUJ4MkdnTFV5cmpNOHVPY0RsT2NCdDNTS0ZuQzVndG42TjZCLVd1aF9zd1NXajJEbXNxSndXZFVSZVB4ZTlDQk1lTjd5LVpnQ1dKWmxpeUUybWlrR0NOTzhRQ3kwVGFiaTJDUG8?oc=5\" target=\"_blank\">Atiku Leads ADC Campaign to Oba of Benin, Pledges Respect for Traditional Institutions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">THISDAYLIVE</font>",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUpRaDBYV1BXSWJhb1dNMjEtdmliMkVWLUJ0dTh5bVMxVWdHVU90T19tRDJPNzljRmo4M2ExQlFtTGNHZm52WjI0RkRzbVdmWUZLSkQ4a3RCMFlTTGU5eUJ4MkdnTFV5cmpNOHVPY0RsT2NCdDNTS0ZuQzVndG42TjZCLVd1aF9zd1NXajJEbXNxSndXZFVSZVB4ZTlDQk1lTjd5LVpnQ1dKWmxpeUUybWlrR0NOTzhRQ3kwVGFiaTJDUG8?oc=5",
+      "id": "81e627a9e1af2efb",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Sofitel CotonouMarina Hôtel · Séjourner →",
+      "description": "",
+      "url": "https://sofitel.accor.com/fr/hotels/B845.html",
       "image_url": null,
-      "author": "THISDAYLIVE",
-      "published_at": "2026-12-09T04:39:27Z",
-      "scraped_at": "2026-12-09T07:09:53Z",
-      "language": "en",
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "hotel"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "323bbd51b4935853",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Bio GuéraStatue équestre · Découvrir →",
+      "description": "",
+      "url": "https://benintourisme.bj/destinations/le-monument-bio-guera/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "general"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "b83f309564d13717",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Cotonou→Entre art, culture, gastronomie et effervescence urbaine, Cotonou est le cœur battant du Bénin et la porte d'entrée de la destination.",
+      "description": "",
+      "url": "https://benintourisme.bj/villes/cotonou/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "restaurant",
+        "culture"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "4fac5853015c381c",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Ouidah→Berceau du Vodun et haut lieu de mémoire de la traite transatlantique, Ouidah est une ville où histoire, spiritualité et culture se rencontrent depuis des siècles.",
+      "description": "",
+      "url": "https://benintourisme.bj/villes/ouidah/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
       "categories": [
         "festival",
         "culture"
@@ -694,17 +424,67 @@
       "is_new": false
     },
     {
-      "id": "c35a64e07019da46",
-      "source": "google_news_en",
-      "source_label": "Google News (EN)",
-      "title": "2027: Oba of Benin receives Atiku, says throne open to all",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXJkd0JaZmd0NEtqXzZHVTFORjJCVHhHWkdfeGdFY1RlNE0wVGl1MTQzS2N4WVg5Rlg1NEZVMEtSbU9FX3VNVG51eGowUTVqdDhxVGQtTDRER3NGN0xoNFJ1Z1Y1NXZDU3A1VVlDcDdEMUU4WDdLS2RxUkpCUkxTaGRENy1HRnhqaDdXVkMtTEFNQ185VlpQTVdPa2xjNDFnRVB3?oc=5\" target=\"_blank\">2027: Oba of Benin receives Atiku, says throne open to all</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Galaxy Television</font>",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXJkd0JaZmd0NEtqXzZHVTFORjJCVHhHWkdfeGdFY1RlNE0wVGl1MTQzS2N4WVg5Rlg1NEZVMEtSbU9FX3VNVG51eGowUTVqdDhxVGQtTDRER3NGN0xoNFJ1Z1Y1NXZDU3A1VVlDcDdEMUU4WDdLS2RxUkpCUkxTaGRENy1HRnhqaDdXVkMtTEFNQ185VlpQTVdPa2xjNDFnRVB3?oc=5",
+      "id": "f507f40f5da03eb4",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Porto-Novo→Capitale du Bénin, Porto-Novo séduit par son patrimoine architectural, ses influences afro-brésiliennes et ses traditions qui façonnent son identité depuis des siècles.",
+      "description": "",
+      "url": "https://benintourisme.bj/villes/porto-novo/",
       "image_url": null,
-      "author": "Galaxy Television",
-      "published_at": "2026-12-08T19:59:19Z",
-      "scraped_at": "2026-12-09T07:09:53Z",
-      "language": "en",
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "festival",
+        "culture"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "d85920d40727d3a6",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Sô-Ava (Ganvié)→Entre villages sur pilotis, canaux paisibles et traditions séculaires, Ganvié, au cœur de Sô-Ava, invite à découvrir un art de vivre unique, entièrement façonné par l'eau.",
+      "description": "",
+      "url": "https://benintourisme.bj/villes/so-ava/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "festival",
+        "culture"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "03ce130e1053a74b",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Abomey→Ancienne capitale du royaume du Danxomè, Abomey dévoile plusieurs siècles d'histoire royale à travers un patrimoine parmi les plus remarquables d'Afrique de l'Ouest.",
+      "description": "",
+      "url": "https://benintourisme.bj/villes/abomey/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
       "categories": [
         "culture"
       ],
@@ -718,19 +498,165 @@
       "is_new": false
     },
     {
-      "id": "b8dc397f1d7d5c0f",
-      "source": "google_news_en",
-      "source_label": "Google News (EN)",
-      "title": "JUST-IN: Atiku Arrives Benin, Visits Oba Of Benin Ahead Of ADC Campaign",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOQl9HaXVrcjZXTjF5QklYYXY1VmpjX2V3SHVUaGxYek1hZ0dlN3hVR0RtbEwxU3JFNV9xZ253MVV0N3lFZE54bkZ1Sk5WUE85R09pMFhNVzdOcGNGSm45ZDYwU05BTXJfSGZQS09odnc3VDM2am1XUDdKc005MzNKR1ZTZ0tRMmxNaFRGc0tMRkRGX19nRWFr?oc=5\" target=\"_blank\">JUST-IN: Atiku Arrives Benin, Visits Oba Of Benin Ahead Of ADC Campaign</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LEADERSHIP Newspapers</font>",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQl9HaXVrcjZXTjF5QklYYXY1VmpjX2V3SHVUaGxYek1hZ0dlN3hVR0RtbEwxU3JFNV9xZ253MVV0N3lFZE54bkZ1Sk5WUE85R09pMFhNVzdOcGNGSm45ZDYwU05BTXJfSGZQS09odnc3VDM2am1XUDdKc005MzNKR1ZTZ0tRMmxNaFRGc0tMRkRGX19nRWFr?oc=5",
+      "id": "052d7be6c957c92c",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Natitingou→Entre montagnes, villages traditionnels et paysages spectaculaires, Natitingou est le point de départ idéal pour découvrir l'une des régions les plus authentiques du Bénin.",
+      "description": "",
+      "url": "https://benintourisme.bj/villes/natitingou/",
       "image_url": null,
-      "author": "LEADERSHIP Newspapers",
-      "published_at": "2026-12-08T14:42:47Z",
-      "scraped_at": "2026-12-09T07:09:53Z",
-      "language": "en",
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
       "categories": [
+        "festival",
         "culture"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "b25207a25b1b2714",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "02-09Janvier 2027Vodun DaysLes Vodun Days, le premier rendez-vous international autour des arts, de la culture et de la spiritualité Vodun.",
+      "description": "",
+      "url": "https://vodundays.bj/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "festival",
+        "culture"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "8b3505fa2d24d541",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "26-27Décembre 2026Weloveya",
+      "description": "",
+      "url": "https://www.weloveyafestival.com/",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "general"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "5eca73078001441c",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "07-08Août 2027Festival des Masques",
+      "description": "",
+      "url": "https://festivaldesmasques.bj",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "festival"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "aecc82313e8c6226",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Monde de Splendeurs",
+      "description": "",
+      "url": "https://benintourisme.bj/?insp_tab=culture#inspiration",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "general"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "648e2181b90623e2",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Inspirations",
+      "description": "",
+      "url": "https://benintourisme.bj/#discover",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "general"
+      ],
+      "engagement": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "views": null
+      },
+      "raw_metadata": {},
+      "is_new": false
+    },
+    {
+      "id": "852ff782caa9a8a7",
+      "source": "benin_tourisme",
+      "source_label": "Bénin Tourisme",
+      "title": "Agenda",
+      "description": "",
+      "url": "https://benintourisme.bj/#events",
+      "image_url": null,
+      "author": "Bénin Tourisme (Officiel)",
+      "published_at": "2026-12-10T20:39:43Z",
+      "scraped_at": "2026-12-10T20:39:43Z",
+      "language": "fr",
+      "categories": [
+        "general"
       ],
       "engagement": {
         "likes": null,
